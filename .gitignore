@@ -1,0 +1,18 @@
+# Supabase CLI state (holds your project ref)
+supabase/.temp/
+supabase/.branches/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+supabase/.env
+supabase/.env.*
+!supabase/.env.example
+
+# Tooling
+node_modules/
+__pycache__/
+.venv/
+.vscode/
+.DS_Store
